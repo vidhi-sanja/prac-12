@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marwadi University - Department of Computer Engineering</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f3f3f3;
+      color: #222;
+    }
+    header {
+      background: #0d3c61;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    nav {
+      background: #003366;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      display: block;
+    }
+    nav a:hover {
+      background: #005599;
+    }
+    section {
+      background: white;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+    }
+    h2 {
+      color: #003366;
+    }
+    ul {
+      margin: 10px 0;
+      padding-left: 20px;
+    }
+    footer {
+      background: #0d3c61;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Marwadi University</h1>
+    <h3>Department of Computer Engineering</h3>
+  </header>
+
+  <nav>
+    <a href="#vision">Vision</a>
+    <a href="#mission">Mission</a>
+    <a href="#outcomes">Program Specific Outcomes</a>
+    <a href="#courses">Courses Offered</a>
+    <a href="#recruiters">Top Recruiters</a>
+  </nav>
+
+  <section id="vision">
+    <h2>Vision</h2>
+    <p>To impart quality technical education through research, innovation, and teamwork for creating professionally superior and ethically strong manpower that meets the global challenges of engineering industries and research organizations.</p>
+  </section>
+
+  <section id="mission">
+    <h2>Mission</h2>
+    <ul>
+      <li>Maintain state-of-the-art ICT enabled teaching and learning methodologies.</li>
+      <li>Enable graduates to become digital age literates, innovators, and professionals.</li>
+      <li>Provide skills, knowledge, and attitudes for success as engineers, leaders, and entrepreneurs.</li>
+      <li>Prepare graduates for lifelong learning and career challenges.</li>
+    </ul>
+  </section>
+
+  <section id="outcomes">
+    <h2>Program Specific Outcomes</h2>
+    <ul>
+      <li>Apply knowledge and competence in the design and development of computer-based systems addressing industrial and social needs.</li>
+      <li>Adapt to emerging technological advancements including cybersecurity, AR/VR, and IoT.</li>
+    </ul>
+  </section>
+
+  <section id="courses">
+    <h2>Courses Offered</h2>
+    <ul>
+      <li>B.Tech in Computer Engineering</li>
+      <li>B.Tech in Cyber Security</li>
+      <li>M.Tech in Computer Engineering</li>
+      <li>Ph.D. in Computer Science & Engineering</li>
+    </ul>
+  </section>
+
+  <section id="recruiters">
+    <h2>Top Recruiters</h2>
+    <ul>
+      <li>TCS</li>
+      <li>Infosys</li>
+      <li>Capgemini</li>
+      <li>Wipro</li>
+      <li>L&amp;T Infotech</li>
+      <li>Cognizant</li>
+      <li>Reliance Industries</li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Marwadi University - Department of Computer Engineering
+  </footer>
+</body>
+</html>
